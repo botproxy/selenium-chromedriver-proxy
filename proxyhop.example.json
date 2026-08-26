@@ -1,0 +1,14 @@
+{
+  "listen": "127.0.0.1:8888",
+  "upstream": "x.botproxy.net:8080",
+
+  "username": "pxu1000-0",
+  "password": "your-proxy-user-password",
+
+  "country": "",
+  "location": "",
+  "residential": "",
+  "session": "",
+
+  "verbose": false
+}

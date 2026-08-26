@@ -1,0 +1,6 @@
+proxyhop.json
+go/proxy-hop
+test/proxy-hop-test-binary
+node_modules/
+__pycache__/
+*.pyc

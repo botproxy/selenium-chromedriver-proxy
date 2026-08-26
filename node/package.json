@@ -1,0 +1,14 @@
+{
+  "name": "selenium-chromedriver-proxy",
+  "version": "1.0.0",
+  "description": "Local proxy hop that adds BotProxy credentials, for browsers that cannot send them themselves",
+  "main": "proxy-hop.js",
+  "bin": { "proxy-hop": "proxy-hop.js" },
+  "scripts": {
+    "start": "node proxy-hop.js"
+  },
+  "license": "MIT",
+  "author": "BotProxy <support@botproxy.net>",
+  "repository": { "type": "git", "url": "git+https://github.com/botproxy/selenium-chromedriver-proxy.git" },
+  "engines": { "node": ">=16" }
+}
