@@ -46,6 +46,9 @@ authentication, which it is perfectly happy to do, and the hop attaches the
 `Proxy-Authorization` header upstream. Nothing in this arrangement depends on a
 browser feature, so the next Chrome release cannot take it away either.
 
+The other ways to do it, and what no longer works, are covered in
+[Setting a ChromeDriver proxy with Selenium in Python](https://botproxy.com/docs/how-to/setting-chromedriver-proxy-auth-with-selenium-using-python/).
+
 ## You may not need this
 
 If the machine running the browser has a **static IP**, add it to your proxy
